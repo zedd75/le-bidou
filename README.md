@@ -1,6 +1,6 @@
-# Le Bidou — site du restaurant
+# Site vitrine "Le Bidou" — site du restaurant
 
-Site vitrine d'un bistrot traditionnel parisien, style **Art déco** (bois, cuir vert, laiton doré).
+Site vitrine d'un bistrot traditionnel parisien, codé de manière a ce que l'utilisateur puisse interragir avec le plus de **simplicité** possible.
 Fait en **React**, découpé en fichiers séparés, **sans installation** ni serveur.
 
 ## Lancer le site
